@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:09:33.214833+00:00",
+  "generated_at": "2026-11-29T01:42:04.025157+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.18701644538518222,
@@ -776,6 +776,18 @@
         "LIGHTER/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-11-29T01:01:53.217192+00:00",
+      "date": "2026-11-29",
+      "selected_symbols": [
+        "BCH/USD",
+        "ONDO/USD",
+        "O/USD",
+        "INJ/USD",
+        "XRP/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
