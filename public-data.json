@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:39:00.899470+00:00",
+  "generated_at": "2026-12-01T01:25:52.330908+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.08315727904647241,
@@ -880,6 +880,18 @@
         "FET/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-01T01:01:56.745903+00:00",
+      "date": "2026-12-01",
+      "selected_symbols": [
+        "EUL/USD",
+        "FIGHT/USD",
+        "USELESS/USD",
+        "PUMP/USD",
+        "HYPE/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
