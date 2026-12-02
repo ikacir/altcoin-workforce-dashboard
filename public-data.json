@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:19:06.389553+00:00",
+  "generated_at": "2026-12-02T01:13:50.869721+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.008641612756715879,
@@ -932,6 +932,18 @@
         "HYPE/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-02T01:01:52.802904+00:00",
+      "date": "2026-12-02",
+      "selected_symbols": [
+        "FIGHT/USD",
+        "USELESS/USD",
+        "TRUMP/USD",
+        "PUMP/USD",
+        "BNB/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
