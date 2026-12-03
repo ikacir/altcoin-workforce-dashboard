@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:39:22.920496+00:00",
+  "generated_at": "2026-12-03T01:25:12.451886+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.08276504613371569,
@@ -984,6 +984,18 @@
         "BNB/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-03T01:01:57.479330+00:00",
+      "date": "2026-12-03",
+      "selected_symbols": [
+        "BILL/USD",
+        "FIGHT/USD",
+        "USELESS/USD",
+        "APE/USD",
+        "RARE/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
