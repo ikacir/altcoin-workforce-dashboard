@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T01:13:50.869721+00:00",
+  "generated_at": "2026-12-03T00:39:22.920496+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.008641612756715879,
-      "momentum_acceleration": -0.4601266378954566,
-      "rel_mom_1d": 0.7621918604259214,
-      "rel_mom_3d": 0.7387493172442201,
-      "rel_mom_7d": 0.7192532859027313,
-      "trend_consistency": -0.36379584347492455,
-      "volatility": 0.8368850069745152,
-      "volume_ratio": 0.46540715333773447
+      "candle_strength": -0.08276504613371569,
+      "momentum_acceleration": 0.10452803276939389,
+      "rel_mom_1d": -0.20772308142741816,
+      "rel_mom_3d": 0.15824812102144936,
+      "rel_mom_7d": 0.2673644359651258,
+      "trend_consistency": 0.1453628544492994,
+      "volatility": -0.1403008828100342,
+      "volume_ratio": -0.2804368880219018
     },
-    "samples": 45,
+    "samples": 40,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.0056203661493567925,
-    "latest_learning_samples": 45,
-    "latest_selected_average_excess_return": 0.11263132246709748,
-    "latest_selected_average_net_return": 0.11825168861645427,
-    "latest_settlement_at": "2026-12-02T00:07:58.204474+00:00",
-    "settlement_count": 18
+    "latest_btc_return": -0.012536943928444844,
+    "latest_learning_samples": 40,
+    "latest_selected_average_excess_return": 0.009238427195613474,
+    "latest_selected_average_net_return": -0.003298516732831369,
+    "latest_settlement_at": "2026-12-03T00:08:03.324315+00:00",
+    "settlement_count": 19
   },
   "performance": [
     {
@@ -718,6 +718,46 @@
       "selected_average_excess_return": 0.11263132246709748,
       "selected_average_net_return": 0.11825168861645427,
       "settled_at": "2026-12-02T00:07:58.204474+00:00"
+    },
+    {
+      "btc_return": -0.012536943928444844,
+      "date": "2026-12-02",
+      "learning_samples": 40,
+      "selected": [
+        {
+          "excess_return": 0.036772685373311687,
+          "gross_return": 0.026235741444866845,
+          "net_return": 0.024235741444866843,
+          "symbol": "FIGHT/USD"
+        },
+        {
+          "excess_return": 0.07470865554099304,
+          "gross_return": 0.0641717116125482,
+          "net_return": 0.0621717116125482,
+          "symbol": "USELESS/USD"
+        },
+        {
+          "excess_return": -0.0559610683592312,
+          "gross_return": -0.06649801228767604,
+          "net_return": -0.06849801228767605,
+          "symbol": "TRUMP/USD"
+        },
+        {
+          "excess_return": -0.008252200121659503,
+          "gross_return": -0.018789144050104345,
+          "net_return": -0.020789144050104347,
+          "symbol": "PUMP/USD"
+        },
+        {
+          "excess_return": -0.001075936455346647,
+          "gross_return": -0.01161288038379149,
+          "net_return": -0.01361288038379149,
+          "symbol": "BNB/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.009238427195613474,
+      "selected_average_net_return": -0.003298516732831369,
+      "settled_at": "2026-12-03T00:08:03.324315+00:00"
     }
   ],
   "plans": [
@@ -943,19 +983,19 @@
         "PUMP/USD",
         "BNB/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.10796203751955526,
-    "momentum_acceleration": 0.08802075188562165,
-    "rel_mom_1d": 0.23249763722285519,
-    "rel_mom_3d": 0.18296437907072427,
-    "rel_mom_7d": 0.1545458404832152,
-    "trend_consistency": 0.08833876499105041,
-    "volatility": -0.1933639251781182,
-    "volume_ratio": 0.10936083989859809
+    "candle_strength": 0.10630673659688095,
+    "momentum_acceleration": 0.09011131254100953,
+    "rel_mom_1d": 0.22834317559430684,
+    "rel_mom_3d": 0.18612934149115326,
+    "rel_mom_7d": 0.15989312920251772,
+    "trend_consistency": 0.09124602208003639,
+    "volatility": -0.19616994283431888,
+    "volume_ratio": 0.10375210213816005
   }
 }
