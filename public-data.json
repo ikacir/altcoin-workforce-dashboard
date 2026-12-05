@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-04T01:11:41.118993+00:00",
+  "generated_at": "2026-12-05T00:13:30.581779+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": -0.43150911192940183,
-      "momentum_acceleration": -0.46805592173751687,
-      "rel_mom_1d": -0.4720351841770369,
-      "rel_mom_3d": -0.5245931615758624,
-      "rel_mom_7d": -0.5272431453615409,
-      "trend_consistency": -0.06599041250712971,
-      "volatility": -0.5474676883608454,
-      "volume_ratio": -0.38843702925152296
+      "candle_strength": 0.2172450741768233,
+      "momentum_acceleration": 0.332218621986033,
+      "rel_mom_1d": 0.33595647775811044,
+      "rel_mom_3d": 0.31844624235283225,
+      "rel_mom_7d": 0.5634544822458841,
+      "trend_consistency": 0.28984072871943634,
+      "volatility": 0.4852432690393841,
+      "volume_ratio": 0.11116776815870018
     },
-    "samples": 42,
+    "samples": 50,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.11046162713189389,
-    "latest_learning_samples": 42,
-    "latest_selected_average_excess_return": -0.027567515602098337,
-    "latest_selected_average_net_return": -0.13802914273399222,
-    "latest_settlement_at": "2026-12-04T00:08:02.403688+00:00",
-    "settlement_count": 20
+    "latest_btc_return": -0.14679528834453515,
+    "latest_learning_samples": 50,
+    "latest_selected_average_excess_return": 0.07542692228405305,
+    "latest_selected_average_net_return": -0.0713683660604821,
+    "latest_settlement_at": "2026-12-05T00:08:01.353712+00:00",
+    "settlement_count": 21
   },
   "performance": [
     {
@@ -798,6 +798,46 @@
       "selected_average_excess_return": -0.027567515602098337,
       "selected_average_net_return": -0.13802914273399222,
       "settled_at": "2026-12-04T00:08:02.403688+00:00"
+    },
+    {
+      "btc_return": -0.14679528834453515,
+      "date": "2026-12-04",
+      "learning_samples": 50,
+      "selected": [
+        {
+          "excess_return": 0.08643751708353808,
+          "gross_return": -0.05835777126099706,
+          "net_return": -0.06035777126099706,
+          "symbol": "STRK/USD"
+        },
+        {
+          "excess_return": 0.10364674188175582,
+          "gross_return": -0.04114854646277932,
+          "net_return": -0.043148546462779325,
+          "symbol": "ZEC/USD"
+        },
+        {
+          "excess_return": 0.21341478966219163,
+          "gross_return": 0.06861950131765648,
+          "net_return": 0.06661950131765648,
+          "symbol": "ALGO/USD"
+        },
+        {
+          "excess_return": -0.010653888975879933,
+          "gross_return": -0.15544917732041508,
+          "net_return": -0.15744917732041508,
+          "symbol": "NEAR/USD"
+        },
+        {
+          "excess_return": -0.015710548231340327,
+          "gross_return": -0.16050583657587547,
+          "net_return": -0.16250583657587547,
+          "symbol": "TRUMP/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.07542692228405305,
+      "selected_average_net_return": -0.0713683660604821,
+      "settled_at": "2026-12-05T00:08:01.353712+00:00"
     }
   ],
   "plans": [
@@ -1047,19 +1087,19 @@
         "STRK/USD",
         "TRUMP/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.09767655435829291,
-    "momentum_acceleration": 0.0807501941062592,
-    "rel_mom_1d": 0.2189024719107661,
-    "rel_mom_3d": 0.17563747825963602,
-    "rel_mom_7d": 0.1493482662952869,
-    "trend_consistency": 0.0899262138298938,
-    "volatility": -0.20711929660153577,
-    "volume_ratio": 0.09598336155312959
+    "candle_strength": 0.10202145584182937,
+    "momentum_acceleration": 0.08739456654597985,
+    "rel_mom_1d": 0.2256216014659283,
+    "rel_mom_3d": 0.18200640310669267,
+    "rel_mom_7d": 0.1606173559402046,
+    "trend_consistency": 0.09572302840428253,
+    "volatility": -0.1974144312207481,
+    "volume_ratio": 0.09820671691630359
   }
 }
