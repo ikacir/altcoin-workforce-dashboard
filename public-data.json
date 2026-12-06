@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-05T01:03:40.302461+00:00",
+  "generated_at": "2026-12-06T00:13:06.649622+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.2172450741768233,
-      "momentum_acceleration": 0.332218621986033,
-      "rel_mom_1d": 0.33595647775811044,
-      "rel_mom_3d": 0.31844624235283225,
-      "rel_mom_7d": 0.5634544822458841,
-      "trend_consistency": 0.28984072871943634,
-      "volatility": 0.4852432690393841,
-      "volume_ratio": 0.11116776815870018
+      "candle_strength": 0.28293948237754374,
+      "momentum_acceleration": -0.3342052689732748,
+      "rel_mom_1d": 0.31531875537198023,
+      "rel_mom_3d": 0.5465699219328695,
+      "rel_mom_7d": 0.041271440841222,
+      "trend_consistency": 0.0993817474449899,
+      "volatility": 0.03310745444027075,
+      "volume_ratio": -0.02794939876131191
     },
     "samples": 50,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.14679528834453515,
+    "latest_btc_return": -0.018414312564424162,
     "latest_learning_samples": 50,
-    "latest_selected_average_excess_return": 0.07542692228405305,
-    "latest_selected_average_net_return": -0.0713683660604821,
-    "latest_settlement_at": "2026-12-05T00:08:01.353712+00:00",
-    "settlement_count": 21
+    "latest_selected_average_excess_return": 0.0979753499999247,
+    "latest_selected_average_net_return": 0.07956103743550054,
+    "latest_settlement_at": "2026-12-06T00:08:02.804854+00:00",
+    "settlement_count": 22
   },
   "performance": [
     {
@@ -838,6 +838,46 @@
       "selected_average_excess_return": 0.07542692228405305,
       "selected_average_net_return": -0.0713683660604821,
       "settled_at": "2026-12-05T00:08:01.353712+00:00"
+    },
+    {
+      "btc_return": -0.018414312564424162,
+      "date": "2026-12-05",
+      "learning_samples": 50,
+      "selected": [
+        {
+          "excess_return": 0.36590988596364193,
+          "gross_return": 0.3494955733992178,
+          "net_return": 0.34749557339921777,
+          "symbol": "ALGO/USD"
+        },
+        {
+          "excess_return": 0.01269428206017398,
+          "gross_return": -0.0037200305042501824,
+          "net_return": -0.0057200305042501825,
+          "symbol": "PAXG/USD"
+        },
+        {
+          "excess_return": -0.03836641578586131,
+          "gross_return": -0.05478072835028547,
+          "net_return": -0.05678072835028547,
+          "symbol": "ZEC/USD"
+        },
+        {
+          "excess_return": 0.012686130900299466,
+          "gross_return": -0.0037281816641246968,
+          "net_return": -0.005728181664124697,
+          "symbol": "HYPE/USD"
+        },
+        {
+          "excess_return": 0.13695286686136943,
+          "gross_return": 0.12053855429694527,
+          "net_return": 0.11853855429694526,
+          "symbol": "VVV/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.0979753499999247,
+      "selected_average_net_return": 0.07956103743550054,
+      "settled_at": "2026-12-06T00:08:02.804854+00:00"
     }
   ],
   "plans": [
@@ -1099,19 +1139,19 @@
         "HYPE/USD",
         "VVV/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.10202145584182937,
-    "momentum_acceleration": 0.08739456654597985,
-    "rel_mom_1d": 0.2256216014659283,
-    "rel_mom_3d": 0.18200640310669267,
-    "rel_mom_7d": 0.1606173559402046,
-    "trend_consistency": 0.09572302840428253,
-    "volatility": -0.1974144312207481,
-    "volume_ratio": 0.09820671691630359
+    "candle_strength": 0.10768024548938024,
+    "momentum_acceleration": 0.08071046116651436,
+    "rel_mom_1d": 0.23192797657336792,
+    "rel_mom_3d": 0.19293780154535006,
+    "rel_mom_7d": 0.16144278475702903,
+    "trend_consistency": 0.09771066335318232,
+    "volatility": -0.19675228213194268,
+    "volume_ratio": 0.09764772894107734
   }
 }
