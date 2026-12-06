@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:13:06.649622+00:00",
+  "generated_at": "2026-12-06T01:27:17.731130+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.28293948237754374,
@@ -1140,6 +1140,18 @@
         "VVV/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-06T01:01:50.063920+00:00",
+      "date": "2026-12-06",
+      "selected_symbols": [
+        "ALGO/USD",
+        "STRK/USD",
+        "HBAR/USD",
+        "XLM/USD",
+        "VVV/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
