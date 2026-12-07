@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:13:18.403321+00:00",
+  "generated_at": "2026-12-07T01:06:56.360726+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.05622137540250502,
@@ -1192,6 +1192,18 @@
         "VVV/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-07T01:01:54.209423+00:00",
+      "date": "2026-12-07",
+      "selected_symbols": [
+        "PAXG/USD",
+        "HYPE/USD",
+        "XAN/USD",
+        "PEPE/USD",
+        "ALGO/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
