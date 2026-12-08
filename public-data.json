@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:25:29.917963+00:00",
+  "generated_at": "2026-12-08T01:11:56.847512+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.05112239118849141,
@@ -1244,6 +1244,18 @@
         "ALGO/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-08T01:02:03.830793+00:00",
+      "date": "2026-12-08",
+      "selected_symbols": [
+        "ZETA/USD",
+        "ESP/USD",
+        "PONS/USD",
+        "FIGHT/USD",
+        "XLM/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
