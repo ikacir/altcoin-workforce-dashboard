@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-07T01:06:56.360726+00:00",
+  "generated_at": "2026-12-08T00:25:29.917963+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": -0.05622137540250502,
-      "momentum_acceleration": -0.3327205927052768,
-      "rel_mom_1d": -0.532524968831189,
-      "rel_mom_3d": -0.6051746128071094,
-      "rel_mom_7d": -0.358305738652327,
-      "trend_consistency": -0.15561856612352026,
-      "volatility": -0.3809354589302775,
-      "volume_ratio": -0.05798574269634551
+      "candle_strength": -0.05112239118849141,
+      "momentum_acceleration": -0.2906239880898874,
+      "rel_mom_1d": -0.5933023142503069,
+      "rel_mom_3d": -0.5170646656894279,
+      "rel_mom_7d": -0.21310467099079433,
+      "trend_consistency": -0.027266162603283278,
+      "volatility": -0.11575171281012836,
+      "volume_ratio": -0.5942409522247838
     },
-    "samples": 50,
+    "samples": 49,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.06793231791482235,
-    "latest_learning_samples": 50,
-    "latest_selected_average_excess_return": -0.1097609333980605,
-    "latest_selected_average_net_return": -0.04182861548323815,
-    "latest_settlement_at": "2026-12-07T00:08:04.637051+00:00",
-    "settlement_count": 23
+    "latest_btc_return": 0.029966082160311602,
+    "latest_learning_samples": 49,
+    "latest_selected_average_excess_return": -0.03836015547015479,
+    "latest_selected_average_net_return": -0.008394073309843186,
+    "latest_settlement_at": "2026-12-08T00:07:53.656449+00:00",
+    "settlement_count": 24
   },
   "performance": [
     {
@@ -918,6 +918,46 @@
       "selected_average_excess_return": -0.1097609333980605,
       "selected_average_net_return": -0.04182861548323815,
       "settled_at": "2026-12-07T00:08:04.637051+00:00"
+    },
+    {
+      "btc_return": 0.029966082160311602,
+      "date": "2026-12-07",
+      "learning_samples": 49,
+      "selected": [
+        {
+          "excess_return": 0.0494979083945879,
+          "gross_return": 0.0814639905548995,
+          "net_return": 0.0794639905548995,
+          "symbol": "XAN/USD"
+        },
+        {
+          "excess_return": -0.03454170455813632,
+          "gross_return": -0.0025756223978247172,
+          "net_return": -0.004575622397824717,
+          "symbol": "PAXG/USD"
+        },
+        {
+          "excess_return": -0.009174059368288745,
+          "gross_return": 0.02279202279202286,
+          "net_return": 0.020792022792022857,
+          "symbol": "PEPE/USD"
+        },
+        {
+          "excess_return": -0.1133046061394386,
+          "gross_return": -0.081338523979127,
+          "net_return": -0.083338523979127,
+          "symbol": "ALGO/USD"
+        },
+        {
+          "excess_return": -0.08427831567949817,
+          "gross_return": -0.05231223351918657,
+          "net_return": -0.05431223351918657,
+          "symbol": "HYPE/USD"
+        }
+      ],
+      "selected_average_excess_return": -0.03836015547015479,
+      "selected_average_net_return": -0.008394073309843186,
+      "settled_at": "2026-12-08T00:07:53.656449+00:00"
     }
   ],
   "plans": [
@@ -1203,19 +1243,19 @@
         "PEPE/USD",
         "ALGO/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.10655581798133014,
-    "momentum_acceleration": 0.07405604931240882,
-    "rel_mom_1d": 0.22127747719674412,
-    "rel_mom_3d": 0.18083430928920788,
-    "rel_mom_7d": 0.15427666998398248,
-    "trend_consistency": 0.09459829203071192,
-    "volatility": -0.20437099131054823,
-    "volume_ratio": 0.09648801408715044
+    "candle_strength": 0.10553337015756031,
+    "momentum_acceleration": 0.06824356955061107,
+    "rel_mom_1d": 0.20941143091173797,
+    "rel_mom_3d": 0.17049301597541933,
+    "rel_mom_7d": 0.15001457656416659,
+    "trend_consistency": 0.09405296877864626,
+    "volatility": -0.2066860255667508,
+    "volume_ratio": 0.08460319504265476
   }
 }
