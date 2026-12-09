@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:41:10.662017+00:00",
+  "generated_at": "2026-12-09T01:05:52.288535+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.09315495024144192,
@@ -1296,6 +1296,18 @@
         "XLM/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-09T01:01:58.980747+00:00",
+      "date": "2026-12-09",
+      "selected_symbols": [
+        "ENA/USD",
+        "NMR/USD",
+        "TRUST/USD",
+        "PEPE/USD",
+        "HYPE/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
