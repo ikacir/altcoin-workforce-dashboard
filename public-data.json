@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:33:26.082072+00:00",
+  "generated_at": "2026-12-11T01:35:17.216443+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.06477576623187137,
@@ -1400,6 +1400,18 @@
         "HYPE/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-11T01:01:53.208669+00:00",
+      "date": "2026-12-11",
+      "selected_symbols": [
+        "FIGHT/USD",
+        "APE/USD",
+        "PEARL/USD",
+        "PEPE/USD",
+        "LTC/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
