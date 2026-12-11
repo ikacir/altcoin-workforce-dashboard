@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-10T01:17:48.972282+00:00",
+  "generated_at": "2026-12-11T00:33:26.082072+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.1278670201057926,
-      "momentum_acceleration": 0.09461134530755855,
-      "rel_mom_1d": -0.19239943694540762,
-      "rel_mom_3d": -0.35987042761645427,
-      "rel_mom_7d": -0.7406517393963465,
-      "trend_consistency": -0.40745268169245186,
-      "volatility": -0.38037246358108756,
-      "volume_ratio": -0.5995017556708403
+      "candle_strength": 0.06477576623187137,
+      "momentum_acceleration": -0.2221658933046488,
+      "rel_mom_1d": -0.39436239634131653,
+      "rel_mom_3d": -0.30558621172230516,
+      "rel_mom_7d": -0.096402674232351,
+      "trend_consistency": -0.04786475811117047,
+      "volatility": -0.11208686851060765,
+      "volume_ratio": -0.40933752766843257
     },
-    "samples": 41,
+    "samples": 50,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.064124264523298,
-    "latest_learning_samples": 41,
-    "latest_selected_average_excess_return": -0.07543954313742307,
-    "latest_selected_average_net_return": -0.011315278614125068,
-    "latest_settlement_at": "2026-12-10T00:08:00.468350+00:00",
-    "settlement_count": 26
+    "latest_btc_return": -0.054271248323230714,
+    "latest_learning_samples": 50,
+    "latest_selected_average_excess_return": 0.006460567288158958,
+    "latest_selected_average_net_return": -0.04781068103507176,
+    "latest_settlement_at": "2026-12-11T00:07:53.975095+00:00",
+    "settlement_count": 27
   },
   "performance": [
     {
@@ -1038,6 +1038,46 @@
       "selected_average_excess_return": -0.07543954313742307,
       "selected_average_net_return": -0.011315278614125068,
       "settled_at": "2026-12-10T00:08:00.468350+00:00"
+    },
+    {
+      "btc_return": -0.054271248323230714,
+      "date": "2026-12-10",
+      "learning_samples": 50,
+      "selected": [
+        {
+          "excess_return": -0.07682854232575753,
+          "gross_return": -0.12909979064898824,
+          "net_return": -0.13109979064898825,
+          "symbol": "ALLO/USD"
+        },
+        {
+          "excess_return": -0.18400042797734728,
+          "gross_return": -0.236271676300578,
+          "net_return": -0.238271676300578,
+          "symbol": "PONS/USD"
+        },
+        {
+          "excess_return": 0.12117177188344008,
+          "gross_return": 0.06890052356020937,
+          "net_return": 0.06690052356020937,
+          "symbol": "APE/USD"
+        },
+        {
+          "excess_return": 0.16696151380995616,
+          "gross_return": 0.11469026548672545,
+          "net_return": 0.11269026548672545,
+          "symbol": "FIGHT/USD"
+        },
+        {
+          "excess_return": 0.004998521050503357,
+          "gross_return": -0.047272727272727355,
+          "net_return": -0.04927272727272736,
+          "symbol": "HYPE/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.006460567288158958,
+      "selected_average_net_return": -0.04781068103507176,
+      "settled_at": "2026-12-11T00:07:53.975095+00:00"
     }
   ],
   "plans": [
@@ -1359,19 +1399,19 @@
         "FIGHT/USD",
         "HYPE/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.10622761155484732,
-    "momentum_acceleration": 0.07653262430664712,
-    "rel_mom_1d": 0.20948788936435092,
-    "rel_mom_3d": 0.15958882124122598,
-    "rel_mom_7d": 0.12917136310077706,
-    "trend_consistency": 0.08352007569210607,
-    "volatility": -0.22211940702786423,
-    "volume_ratio": 0.07172732986630068
+    "candle_strength": 0.10752312687948475,
+    "momentum_acceleration": 0.07208930644055414,
+    "rel_mom_1d": 0.2016006414375246,
+    "rel_mom_3d": 0.15347709700677986,
+    "rel_mom_7d": 0.12724330961613003,
+    "trend_consistency": 0.08256278052988265,
+    "volatility": -0.2243611443980764,
+    "volume_ratio": 0.06354057931293203
   }
 }
