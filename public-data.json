@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:29:12.160069+00:00",
+  "generated_at": "2026-12-12T01:24:44.308673+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.21670245483044476,
@@ -1452,6 +1452,18 @@
         "LTC/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-12T01:01:50.529184+00:00",
+      "date": "2026-12-12",
+      "selected_symbols": [
+        "CAP/USD",
+        "PROS/USD",
+        "PEARL/USD",
+        "LTC/USD",
+        "NMR/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
