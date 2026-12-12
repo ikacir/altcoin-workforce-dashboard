@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T01:35:17.216443+00:00",
+  "generated_at": "2026-12-12T00:29:12.160069+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.06477576623187137,
-      "momentum_acceleration": -0.2221658933046488,
-      "rel_mom_1d": -0.39436239634131653,
-      "rel_mom_3d": -0.30558621172230516,
-      "rel_mom_7d": -0.096402674232351,
-      "trend_consistency": -0.04786475811117047,
-      "volatility": -0.11208686851060765,
-      "volume_ratio": -0.40933752766843257
+      "candle_strength": 0.21670245483044476,
+      "momentum_acceleration": -0.4740628871963515,
+      "rel_mom_1d": -0.10402408102492741,
+      "rel_mom_3d": 0.3042147722133543,
+      "rel_mom_7d": 0.01562229981856103,
+      "trend_consistency": 0.3263974803671603,
+      "volatility": -0.29349031133938613,
+      "volume_ratio": -0.03815089883576014
     },
-    "samples": 50,
+    "samples": 43,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.054271248323230714,
-    "latest_learning_samples": 50,
-    "latest_selected_average_excess_return": 0.006460567288158958,
-    "latest_selected_average_net_return": -0.04781068103507176,
-    "latest_settlement_at": "2026-12-11T00:07:53.975095+00:00",
-    "settlement_count": 27
+    "latest_btc_return": -0.005126718073747982,
+    "latest_learning_samples": 43,
+    "latest_selected_average_excess_return": 0.03390352364588076,
+    "latest_selected_average_net_return": 0.02877680557213278,
+    "latest_settlement_at": "2026-12-12T00:08:03.970114+00:00",
+    "settlement_count": 28
   },
   "performance": [
     {
@@ -1078,6 +1078,46 @@
       "selected_average_excess_return": 0.006460567288158958,
       "selected_average_net_return": -0.04781068103507176,
       "settled_at": "2026-12-11T00:07:53.975095+00:00"
+    },
+    {
+      "btc_return": -0.005126718073747982,
+      "date": "2026-12-11",
+      "learning_samples": 43,
+      "selected": [
+        {
+          "excess_return": 0.01791124150879031,
+          "gross_return": 0.01478452343504233,
+          "net_return": 0.01278452343504233,
+          "symbol": "FIGHT/USD"
+        },
+        {
+          "excess_return": -0.006703659721163378,
+          "gross_return": -0.00983037779491136,
+          "net_return": -0.01183037779491136,
+          "symbol": "APE/USD"
+        },
+        {
+          "excess_return": 0.11203017294197148,
+          "gross_return": 0.1089034548682235,
+          "net_return": 0.1069034548682235,
+          "symbol": "PEARL/USD"
+        },
+        {
+          "excess_return": -0.021263525828691066,
+          "gross_return": -0.024390243902439046,
+          "net_return": -0.026390243902439048,
+          "symbol": "PEPE/USD"
+        },
+        {
+          "excess_return": 0.06754338932849646,
+          "gross_return": 0.06441667125474848,
+          "net_return": 0.06241667125474848,
+          "symbol": "LTC/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.03390352364588076,
+      "selected_average_net_return": 0.02877680557213278,
+      "settled_at": "2026-12-12T00:08:03.970114+00:00"
     }
   ],
   "plans": [
@@ -1411,19 +1451,19 @@
         "PEPE/USD",
         "LTC/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.10752312687948475,
-    "momentum_acceleration": 0.07208930644055414,
-    "rel_mom_1d": 0.2016006414375246,
-    "rel_mom_3d": 0.15347709700677986,
-    "rel_mom_7d": 0.12724330961613003,
-    "trend_consistency": 0.08256278052988265,
-    "volatility": -0.2243611443980764,
-    "volume_ratio": 0.06354057931293203
+    "candle_strength": 0.11185717597609364,
+    "momentum_acceleration": 0.06260804869662712,
+    "rel_mom_1d": 0.19952015981702606,
+    "rel_mom_3d": 0.15956139245104695,
+    "rel_mom_7d": 0.12755575561250126,
+    "trend_consistency": 0.08909073013722586,
+    "volatility": -0.23023095062486412,
+    "volume_ratio": 0.06277756133621683
   }
 }
