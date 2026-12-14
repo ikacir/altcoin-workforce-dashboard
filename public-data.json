@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:09:39.882037+00:00",
+  "generated_at": "2026-12-14T01:34:08.156715+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.05333848639281294,
@@ -1556,6 +1556,18 @@
         "AERO/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-14T01:01:50.740374+00:00",
+      "date": "2026-12-14",
+      "selected_symbols": [
+        "LINEA/USD",
+        "FIGHT/USD",
+        "ICNT/USD",
+        "DATA/USD",
+        "ETC/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
