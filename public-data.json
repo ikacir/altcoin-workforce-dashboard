@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-13T01:35:09.896796+00:00",
+  "generated_at": "2026-12-14T00:09:39.882037+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.2862409060152395,
-      "momentum_acceleration": 0.6098852596760875,
-      "rel_mom_1d": 0.286369540510468,
-      "rel_mom_3d": 0.06685719925760199,
-      "rel_mom_7d": 0.0477074974470477,
-      "trend_consistency": 0.016790907271824092,
-      "volatility": -0.15654834923236896,
-      "volume_ratio": -0.1611934845443301
+      "candle_strength": 0.05333848639281294,
+      "momentum_acceleration": -0.20041868046271713,
+      "rel_mom_1d": -0.7581344576398803,
+      "rel_mom_3d": -0.7057905543065423,
+      "rel_mom_7d": -0.03821091932317626,
+      "trend_consistency": 0.01821579372357019,
+      "volatility": -0.5969676468916878,
+      "volume_ratio": -0.8177480099278992
     },
-    "samples": 42,
+    "samples": 33,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.003602991678398393,
-    "latest_learning_samples": 42,
-    "latest_selected_average_excess_return": 0.003656198732934413,
-    "latest_selected_average_net_return": 0.007259190411332805,
-    "latest_settlement_at": "2026-12-13T00:08:09.548728+00:00",
-    "settlement_count": 29
+    "latest_btc_return": -0.005634855666922234,
+    "latest_learning_samples": 33,
+    "latest_selected_average_excess_return": -0.012868571892272595,
+    "latest_selected_average_net_return": -0.01850342755919483,
+    "latest_settlement_at": "2026-12-14T00:08:04.861411+00:00",
+    "settlement_count": 30
   },
   "performance": [
     {
@@ -1158,6 +1158,46 @@
       "selected_average_excess_return": 0.003656198732934413,
       "selected_average_net_return": 0.007259190411332805,
       "settled_at": "2026-12-13T00:08:09.548728+00:00"
+    },
+    {
+      "btc_return": -0.005634855666922234,
+      "date": "2026-12-13",
+      "learning_samples": 33,
+      "selected": [
+        {
+          "excess_return": -0.0341134887039386,
+          "gross_return": -0.03774834437086083,
+          "net_return": -0.03974834437086083,
+          "symbol": "PONS/USD"
+        },
+        {
+          "excess_return": -0.0013619125924125824,
+          "gross_return": -0.004996768259334816,
+          "net_return": -0.006996768259334816,
+          "symbol": "LTC/USD"
+        },
+        {
+          "excess_return": -0.003975588585026777,
+          "gross_return": -0.007610444251949011,
+          "net_return": -0.009610444251949011,
+          "symbol": "PEARL/USD"
+        },
+        {
+          "excess_return": -0.009272640609761516,
+          "gross_return": -0.01290749627668375,
+          "net_return": -0.01490749627668375,
+          "symbol": "QNT/USD"
+        },
+        {
+          "excess_return": -0.015619228970223498,
+          "gross_return": -0.01925408463714573,
+          "net_return": -0.02125408463714573,
+          "symbol": "AERO/USD"
+        }
+      ],
+      "selected_average_excess_return": -0.012868571892272595,
+      "selected_average_net_return": -0.01850342755919483,
+      "settled_at": "2026-12-14T00:08:04.861411+00:00"
     }
   ],
   "plans": [
@@ -1515,19 +1555,19 @@
         "QNT/USD",
         "AERO/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.11758199409639843,
-    "momentum_acceleration": 0.07480575389014887,
-    "rel_mom_1d": 0.20524755062723543,
-    "rel_mom_3d": 0.16089853643619897,
-    "rel_mom_7d": 0.1285099055614422,
-    "trend_consistency": 0.08942654828266235,
-    "volatility": -0.2333619176095115,
-    "volume_ratio": 0.059553691645330226
+    "candle_strength": 0.11864876382425468,
+    "momentum_acceleration": 0.07079738028089454,
+    "rel_mom_1d": 0.19008486147443782,
+    "rel_mom_3d": 0.14678272535006814,
+    "rel_mom_7d": 0.12774568717497867,
+    "trend_consistency": 0.08979086415713375,
+    "volatility": -0.24530127054734524,
+    "volume_ratio": 0.04319873144677224
   }
 }
