@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:11:51.260308+00:00",
+  "generated_at": "2026-12-16T01:12:32.847268+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.1514763637109815,
@@ -1660,6 +1660,18 @@
         "STRK/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-16T01:01:30.373568+00:00",
+      "date": "2026-12-16",
+      "selected_symbols": [
+        "LTC/USD",
+        "LIGHTER/USD",
+        "PEARL/USD",
+        "ALGO/USD",
+        "VVV/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
