@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:19:38.169428+00:00",
+  "generated_at": "2026-12-17T01:06:02.163703+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.15173749307751908,
@@ -1712,6 +1712,18 @@
         "VVV/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-17T01:01:29.646796+00:00",
+      "date": "2026-12-17",
+      "selected_symbols": [
+        "O/USD",
+        "LIGHTER/USD",
+        "ENA/USD",
+        "AVAX/USD",
+        "TAO/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
