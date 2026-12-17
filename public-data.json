@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-16T01:12:32.847268+00:00",
+  "generated_at": "2026-12-17T00:19:38.169428+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.1514763637109815,
-      "momentum_acceleration": 0.1684879319384257,
-      "rel_mom_1d": 0.004471957045543424,
-      "rel_mom_3d": 0.21369929597392806,
-      "rel_mom_7d": -0.11541512799095795,
-      "trend_consistency": -0.11801387890699484,
-      "volatility": 0.5112709081343781,
-      "volume_ratio": 0.40190417633442743
+      "candle_strength": 0.15173749307751908,
+      "momentum_acceleration": -0.17053527864313742,
+      "rel_mom_1d": 0.20987870555915086,
+      "rel_mom_3d": 0.26673844351863507,
+      "rel_mom_7d": 0.1603812154048789,
+      "trend_consistency": 0.03170748352235631,
+      "volatility": 0.10110010108680437,
+      "volume_ratio": -0.22794052272541498
     },
-    "samples": 40,
+    "samples": 46,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.030447097015561586,
-    "latest_learning_samples": 40,
-    "latest_selected_average_excess_return": 0.03911399319338971,
-    "latest_selected_average_net_return": 0.00866689617782812,
-    "latest_settlement_at": "2026-12-16T00:08:00.888511+00:00",
-    "settlement_count": 32
+    "latest_btc_return": -0.011200183810800679,
+    "latest_learning_samples": 46,
+    "latest_selected_average_excess_return": 0.04155779146038152,
+    "latest_selected_average_net_return": 0.030357607649580842,
+    "latest_settlement_at": "2026-12-17T00:07:59.920494+00:00",
+    "settlement_count": 33
   },
   "performance": [
     {
@@ -1278,6 +1278,46 @@
       "selected_average_excess_return": 0.03911399319338971,
       "selected_average_net_return": 0.00866689617782812,
       "settled_at": "2026-12-16T00:08:00.888511+00:00"
+    },
+    {
+      "btc_return": -0.011200183810800679,
+      "date": "2026-12-16",
+      "learning_samples": 46,
+      "selected": [
+        {
+          "excess_return": -2.798546048675063e-06,
+          "gross_return": -0.009202982356849354,
+          "net_return": -0.011202982356849354,
+          "symbol": "LTC/USD"
+        },
+        {
+          "excess_return": 0.08637359152814161,
+          "gross_return": 0.07717340771734094,
+          "net_return": 0.07517340771734093,
+          "symbol": "LIGHTER/USD"
+        },
+        {
+          "excess_return": 0.04193506930214097,
+          "gross_return": 0.03273488549134029,
+          "net_return": 0.03073488549134029,
+          "symbol": "PEARL/USD"
+        },
+        {
+          "excess_return": -0.01128040019001042,
+          "gross_return": -0.020480584000811097,
+          "net_return": -0.0224805840008111,
+          "symbol": "ALGO/USD"
+        },
+        {
+          "excess_return": 0.09076349520768412,
+          "gross_return": 0.08156331139688344,
+          "net_return": 0.07956331139688344,
+          "symbol": "VVV/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.04155779146038152,
+      "selected_average_net_return": 0.030357607649580842,
+      "settled_at": "2026-12-17T00:07:59.920494+00:00"
     }
   ],
   "plans": [
@@ -1671,19 +1711,19 @@
         "ALGO/USD",
         "VVV/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.12877295641687525,
-    "momentum_acceleration": 0.0715805578603897,
-    "rel_mom_1d": 0.1887596596023391,
-    "rel_mom_3d": 0.14988181718433927,
-    "rel_mom_7d": 0.12640697118520547,
-    "trend_consistency": 0.08544988615842253,
-    "volatility": -0.23510823763919023,
-    "volume_ratio": 0.04566728648028086
+    "candle_strength": 0.13180770627842564,
+    "momentum_acceleration": 0.06816985228752696,
+    "rel_mom_1d": 0.1929572337135221,
+    "rel_mom_3d": 0.15521658605471197,
+    "rel_mom_7d": 0.12961459549330304,
+    "trend_consistency": 0.08608403582886966,
+    "volatility": -0.23308623561745415,
+    "volume_ratio": 0.041108476025772556
   }
 }
