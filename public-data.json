@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-17T01:06:02.163703+00:00",
+  "generated_at": "2026-12-18T00:10:35.774069+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.15173749307751908,
-      "momentum_acceleration": -0.17053527864313742,
-      "rel_mom_1d": 0.20987870555915086,
-      "rel_mom_3d": 0.26673844351863507,
-      "rel_mom_7d": 0.1603812154048789,
-      "trend_consistency": 0.03170748352235631,
-      "volatility": 0.10110010108680437,
-      "volume_ratio": -0.22794052272541498
+      "candle_strength": 0.03197924846322382,
+      "momentum_acceleration": 0.1450246780491784,
+      "rel_mom_1d": 0.3997449450873184,
+      "rel_mom_3d": 0.1477838782861616,
+      "rel_mom_7d": 0.26849312797523744,
+      "trend_consistency": 0.16033163103403508,
+      "volatility": -0.42391148114393085,
+      "volume_ratio": -0.28300615710258287
     },
-    "samples": 46,
+    "samples": 45,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.011200183810800679,
-    "latest_learning_samples": 46,
-    "latest_selected_average_excess_return": 0.04155779146038152,
-    "latest_selected_average_net_return": 0.030357607649580842,
-    "latest_settlement_at": "2026-12-17T00:07:59.920494+00:00",
-    "settlement_count": 33
+    "latest_btc_return": 0.002570984798472953,
+    "latest_learning_samples": 45,
+    "latest_selected_average_excess_return": 0.03957563622876783,
+    "latest_selected_average_net_return": 0.04214662102724078,
+    "latest_settlement_at": "2026-12-18T00:08:10.311770+00:00",
+    "settlement_count": 34
   },
   "performance": [
     {
@@ -1318,6 +1318,46 @@
       "selected_average_excess_return": 0.04155779146038152,
       "selected_average_net_return": 0.030357607649580842,
       "settled_at": "2026-12-17T00:07:59.920494+00:00"
+    },
+    {
+      "btc_return": 0.002570984798472953,
+      "date": "2026-12-17",
+      "learning_samples": 45,
+      "selected": [
+        {
+          "excess_return": -0.01212765986144537,
+          "gross_return": -0.007556675062972418,
+          "net_return": -0.009556675062972418,
+          "symbol": "O/USD"
+        },
+        {
+          "excess_return": 0.021309371586762493,
+          "gross_return": 0.025880356385235448,
+          "net_return": 0.023880356385235446,
+          "symbol": "LIGHTER/USD"
+        },
+        {
+          "excess_return": 0.1252305986244573,
+          "gross_return": 0.12980158342293024,
+          "net_return": 0.12780158342293024,
+          "symbol": "ENA/USD"
+        },
+        {
+          "excess_return": 0.02289294706316447,
+          "gross_return": 0.027463931861637425,
+          "net_return": 0.025463931861637423,
+          "symbol": "AVAX/USD"
+        },
+        {
+          "excess_return": 0.04057292373090027,
+          "gross_return": 0.04514390852937322,
+          "net_return": 0.04314390852937322,
+          "symbol": "TAO/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.03957563622876783,
+      "selected_average_net_return": 0.04214662102724078,
+      "settled_at": "2026-12-18T00:08:10.311770+00:00"
     }
   ],
   "plans": [
@@ -1723,19 +1763,19 @@
         "AVAX/USD",
         "TAO/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.13180770627842564,
-    "momentum_acceleration": 0.06816985228752696,
-    "rel_mom_1d": 0.1929572337135221,
-    "rel_mom_3d": 0.15521658605471197,
-    "rel_mom_7d": 0.12961459549330304,
-    "trend_consistency": 0.08608403582886966,
-    "volatility": -0.23308623561745415,
-    "volume_ratio": 0.041108476025772556
+    "candle_strength": 0.1324472912476901,
+    "momentum_acceleration": 0.07107034584851053,
+    "rel_mom_1d": 0.20095213261526848,
+    "rel_mom_3d": 0.1581722636204352,
+    "rel_mom_7d": 0.1349844580528078,
+    "trend_consistency": 0.08929066844955036,
+    "volatility": -0.24156446524033276,
+    "volume_ratio": 0.0354483528837209
   }
 }
