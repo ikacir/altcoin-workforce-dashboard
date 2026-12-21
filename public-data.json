@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T01:15:48.829870+00:00",
+  "generated_at": "2026-12-21T00:19:08.087341+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.2266872618466501,
-      "momentum_acceleration": 0.18037144405127123,
-      "rel_mom_1d": 0.4292207528827707,
-      "rel_mom_3d": 0.475357908842097,
-      "rel_mom_7d": -0.02348325575983693,
-      "trend_consistency": 0.19258331833965608,
-      "volatility": -0.5741798073690687,
-      "volume_ratio": -0.10597466172706915
+      "candle_strength": 0.12182708949550536,
+      "momentum_acceleration": 0.7997288246562275,
+      "rel_mom_1d": 0.8429900085499624,
+      "rel_mom_3d": -0.17756858709431922,
+      "rel_mom_7d": -0.48377148169025885,
+      "trend_consistency": -0.18490332672840154,
+      "volatility": 0.4947974682126815,
+      "volume_ratio": 0.07001103343790217
     },
-    "samples": 44,
+    "samples": 38,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.01580715307792313,
-    "latest_learning_samples": 44,
-    "latest_selected_average_excess_return": -0.010789929884656857,
-    "latest_selected_average_net_return": 0.005017223193266274,
-    "latest_settlement_at": "2026-12-20T00:08:00.227771+00:00",
-    "settlement_count": 36
+    "latest_btc_return": -0.012272610490425606,
+    "latest_learning_samples": 38,
+    "latest_selected_average_excess_return": 0.005237867064140356,
+    "latest_selected_average_net_return": -0.007034743426285251,
+    "latest_settlement_at": "2026-12-21T00:08:01.440765+00:00",
+    "settlement_count": 37
   },
   "performance": [
     {
@@ -1438,6 +1438,46 @@
       "selected_average_excess_return": -0.010789929884656857,
       "selected_average_net_return": 0.005017223193266274,
       "settled_at": "2026-12-20T00:08:00.227771+00:00"
+    },
+    {
+      "btc_return": -0.012272610490425606,
+      "date": "2026-12-20",
+      "learning_samples": 38,
+      "selected": [
+        {
+          "excess_return": 0.13808429314081794,
+          "gross_return": 0.12781168265039233,
+          "net_return": 0.12581168265039233,
+          "symbol": "USELESS/USD"
+        },
+        {
+          "excess_return": -0.0028769367729689615,
+          "gross_return": -0.013149547263394568,
+          "net_return": -0.015149547263394568,
+          "symbol": "MORPHO/USD"
+        },
+        {
+          "excess_return": -0.007937015280257365,
+          "gross_return": -0.01820962577068297,
+          "net_return": -0.02020962577068297,
+          "symbol": "AERO/USD"
+        },
+        {
+          "excess_return": -0.05815246596217383,
+          "gross_return": -0.06842507645259943,
+          "net_return": -0.07042507645259943,
+          "symbol": "WLD/USD"
+        },
+        {
+          "excess_return": -0.042928539804716004,
+          "gross_return": -0.05320115029514161,
+          "net_return": -0.05520115029514161,
+          "symbol": "ENA/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.005237867064140356,
+      "selected_average_net_return": -0.007034743426285251,
+      "settled_at": "2026-12-21T00:08:01.440765+00:00"
     }
   ],
   "plans": [
@@ -1879,19 +1919,19 @@
         "WLD/USD",
         "ENA/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.13487426755450913,
-    "momentum_acceleration": 0.0821033184455653,
-    "rel_mom_1d": 0.21250326057431815,
-    "rel_mom_3d": 0.16667859054874842,
-    "rel_mom_7d": 0.12294205729366639,
-    "trend_consistency": 0.09311809701124646,
-    "volatility": -0.2668405438675595,
-    "volume_ratio": 0.03204896020729894
+    "candle_strength": 0.13731080934441922,
+    "momentum_acceleration": 0.09809789493868985,
+    "rel_mom_1d": 0.2293630607453174,
+    "rel_mom_3d": 0.16312721880686204,
+    "rel_mom_7d": 0.11326662765986122,
+    "trend_consistency": 0.08942003047667843,
+    "volatility": -0.25694459450330587,
+    "volume_ratio": 0.033449180876056986
   }
 }
