@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:18:57.644519+00:00",
+  "generated_at": "2026-12-23T01:28:18.305139+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.18523465080604468,
@@ -2024,6 +2024,18 @@
         "AIOZ/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-23T01:01:43.124241+00:00",
+      "date": "2026-12-23",
+      "selected_symbols": [
+        "ZEC/USD",
+        "STRK/USD",
+        "ALGO/USD",
+        "HYPE/USD",
+        "DOGE/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
