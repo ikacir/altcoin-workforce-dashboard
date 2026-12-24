@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:19:08.625614+00:00",
+  "generated_at": "2026-12-24T01:26:09.830345+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": -0.02042900624187136,
@@ -2076,6 +2076,18 @@
         "DOGE/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-24T01:01:44.306313+00:00",
+      "date": "2026-12-24",
+      "selected_symbols": [
+        "VVV/USD",
+        "HOME/USD",
+        "WLD/USD",
+        "PUMP/USD",
+        "XRP/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
