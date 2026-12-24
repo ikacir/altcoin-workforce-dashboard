@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T01:28:18.305139+00:00",
+  "generated_at": "2026-12-24T00:19:08.625614+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": -0.18523465080604468,
-      "momentum_acceleration": 0.4030967116926726,
-      "rel_mom_1d": 0.4448063438689789,
-      "rel_mom_3d": 0.3365490536051066,
-      "rel_mom_7d": 0.24841782987962033,
-      "trend_consistency": -0.124722068405792,
-      "volatility": 0.47330710307557944,
-      "volume_ratio": 0.2584816365555516
+      "candle_strength": -0.02042900624187136,
+      "momentum_acceleration": -0.20958241858662183,
+      "rel_mom_1d": 0.35549340969371274,
+      "rel_mom_3d": 0.4324334223640749,
+      "rel_mom_7d": 0.6283374635984847,
+      "trend_consistency": 0.4213522168373037,
+      "volatility": 0.019639211540228678,
+      "volume_ratio": -0.12520519377980371
     },
     "samples": 40,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.06894355163575305,
+    "latest_btc_return": -0.006847896779297424,
     "latest_learning_samples": 40,
-    "latest_selected_average_excess_return": 0.005080148427662778,
-    "latest_selected_average_net_return": 0.07402370006341583,
-    "latest_settlement_at": "2026-12-23T00:08:07.636686+00:00",
-    "settlement_count": 39
+    "latest_selected_average_excess_return": -0.007929924704131276,
+    "latest_selected_average_net_return": -0.0147778214834287,
+    "latest_settlement_at": "2026-12-24T00:08:06.021882+00:00",
+    "settlement_count": 40
   },
   "performance": [
     {
@@ -1558,6 +1558,46 @@
       "selected_average_excess_return": 0.005080148427662778,
       "selected_average_net_return": 0.07402370006341583,
       "settled_at": "2026-12-23T00:08:07.636686+00:00"
+    },
+    {
+      "btc_return": -0.006847896779297424,
+      "date": "2026-12-23",
+      "learning_samples": 40,
+      "selected": [
+        {
+          "excess_return": -0.0499775379744527,
+          "gross_return": -0.054825434753750124,
+          "net_return": -0.056825434753750126,
+          "symbol": "ZEC/USD"
+        },
+        {
+          "excess_return": 0.0006932725018407044,
+          "gross_return": -0.00415462427745672,
+          "net_return": -0.00615462427745672,
+          "symbol": "STRK/USD"
+        },
+        {
+          "excess_return": -0.009550364562729174,
+          "gross_return": -0.014398261342026597,
+          "net_return": -0.0163982613420266,
+          "symbol": "ALGO/USD"
+        },
+        {
+          "excess_return": 0.019139991464424688,
+          "gross_return": 0.014292094685127266,
+          "net_return": 0.012292094685127266,
+          "symbol": "HYPE/USD"
+        },
+        {
+          "excess_return": 4.5015050260112724e-05,
+          "gross_return": -0.004802881729037312,
+          "net_return": -0.006802881729037312,
+          "symbol": "DOGE/USD"
+        }
+      ],
+      "selected_average_excess_return": -0.007929924704131276,
+      "selected_average_net_return": -0.0147778214834287,
+      "settled_at": "2026-12-24T00:08:06.021882+00:00"
     }
   ],
   "plans": [
@@ -2035,19 +2075,19 @@
         "HYPE/USD",
         "DOGE/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.1316277078347385,
-    "momentum_acceleration": 0.11047716710719589,
-    "rel_mom_1d": 0.22878139969740827,
-    "rel_mom_3d": 0.17115993326690626,
-    "rel_mom_7d": 0.1284551711278755,
-    "trend_consistency": 0.09188191759825617,
-    "volatility": -0.26385994054852274,
-    "volume_ratio": 0.028312549566527356
+    "candle_strength": 0.13121912770990107,
+    "momentum_acceleration": 0.10628551873546345,
+    "rel_mom_1d": 0.2358912678912825,
+    "rel_mom_3d": 0.17980860171418775,
+    "rel_mom_7d": 0.14102192039984518,
+    "trend_consistency": 0.10030896193500224,
+    "volatility": -0.26346715631771817,
+    "volume_ratio": 0.02580844569093128
   }
 }
