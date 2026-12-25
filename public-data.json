@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-24T01:26:09.830345+00:00",
+  "generated_at": "2026-12-25T00:30:41.008147+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": -0.02042900624187136,
-      "momentum_acceleration": -0.20958241858662183,
-      "rel_mom_1d": 0.35549340969371274,
-      "rel_mom_3d": 0.4324334223640749,
-      "rel_mom_7d": 0.6283374635984847,
-      "trend_consistency": 0.4213522168373037,
-      "volatility": 0.019639211540228678,
-      "volume_ratio": -0.12520519377980371
+      "candle_strength": 0.01203456087427895,
+      "momentum_acceleration": -0.6188976207171337,
+      "rel_mom_1d": -0.6105050212472789,
+      "rel_mom_3d": -0.30555633308546737,
+      "rel_mom_7d": -0.22724888796219309,
+      "trend_consistency": 0.038793891414448986,
+      "volatility": -0.14650978339795365,
+      "volume_ratio": -0.5881172593421057
     },
-    "samples": 40,
+    "samples": 42,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": -0.006847896779297424,
-    "latest_learning_samples": 40,
-    "latest_selected_average_excess_return": -0.007929924704131276,
-    "latest_selected_average_net_return": -0.0147778214834287,
-    "latest_settlement_at": "2026-12-24T00:08:06.021882+00:00",
-    "settlement_count": 40
+    "latest_btc_return": 0.044870185135376994,
+    "latest_learning_samples": 42,
+    "latest_selected_average_excess_return": 0.009325496036070958,
+    "latest_selected_average_net_return": 0.05419568117144795,
+    "latest_settlement_at": "2026-12-25T00:08:01.422487+00:00",
+    "settlement_count": 41
   },
   "performance": [
     {
@@ -1598,6 +1598,46 @@
       "selected_average_excess_return": -0.007929924704131276,
       "selected_average_net_return": -0.0147778214834287,
       "settled_at": "2026-12-24T00:08:06.021882+00:00"
+    },
+    {
+      "btc_return": 0.044870185135376994,
+      "date": "2026-12-24",
+      "learning_samples": 42,
+      "selected": [
+        {
+          "excess_return": -0.007963770834640949,
+          "gross_return": 0.03890641430073605,
+          "net_return": 0.036906414300736046,
+          "symbol": "HOME/USD"
+        },
+        {
+          "excess_return": -0.01676095724025317,
+          "gross_return": 0.030109227895123825,
+          "net_return": 0.028109227895123823,
+          "symbol": "VVV/USD"
+        },
+        {
+          "excess_return": 0.09768213417422378,
+          "gross_return": 0.14455231930960077,
+          "net_return": 0.14255231930960077,
+          "symbol": "PUMP/USD"
+        },
+        {
+          "excess_return": -0.026605181238260833,
+          "gross_return": 0.020265003897116163,
+          "net_return": 0.01826500389711616,
+          "symbol": "WLD/USD"
+        },
+        {
+          "excess_return": 0.0002752553192859608,
+          "gross_return": 0.04714544045466296,
+          "net_return": 0.045145440454662955,
+          "symbol": "XRP/USD"
+        }
+      ],
+      "selected_average_excess_return": 0.009325496036070958,
+      "selected_average_net_return": 0.05419568117144795,
+      "settled_at": "2026-12-25T00:08:01.422487+00:00"
     }
   ],
   "plans": [
@@ -2087,19 +2127,19 @@
         "PUMP/USD",
         "XRP/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.13121912770990107,
-    "momentum_acceleration": 0.10628551873546345,
-    "rel_mom_1d": 0.2358912678912825,
-    "rel_mom_3d": 0.17980860171418775,
-    "rel_mom_7d": 0.14102192039984518,
-    "trend_consistency": 0.10030896193500224,
-    "volatility": -0.26346715631771817,
-    "volume_ratio": 0.02580844569093128
+    "candle_strength": 0.13145981892738665,
+    "momentum_acceleration": 0.09390756632112078,
+    "rel_mom_1d": 0.22368116746633693,
+    "rel_mom_3d": 0.1736974750524784,
+    "rel_mom_7d": 0.1364769426406013,
+    "trend_consistency": 0.10108483976329122,
+    "volatility": -0.2663973519856772,
+    "volume_ratio": 0.014046100504089167
   }
 }
