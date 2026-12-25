@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:30:41.008147+00:00",
+  "generated_at": "2026-12-25T01:39:34.442293+00:00",
   "learning": {
     "factor_correlations": {
       "candle_strength": 0.01203456087427895,
@@ -2128,6 +2128,18 @@
         "XRP/USD"
       ],
       "status": "settled"
+    },
+    {
+      "created_at": "2026-12-25T01:01:50.445624+00:00",
+      "date": "2026-12-25",
+      "selected_symbols": [
+        "STRK/USD",
+        "PUMP/USD",
+        "ZEC/USD",
+        "LIGHTER/USD",
+        "AERO/USD"
+      ],
+      "status": "open"
     }
   ],
   "schema_version": 1,
