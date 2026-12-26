@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T01:39:34.442293+00:00",
+  "generated_at": "2026-12-26T00:28:45.811180+00:00",
   "learning": {
     "factor_correlations": {
-      "candle_strength": 0.01203456087427895,
-      "momentum_acceleration": -0.6188976207171337,
-      "rel_mom_1d": -0.6105050212472789,
-      "rel_mom_3d": -0.30555633308546737,
-      "rel_mom_7d": -0.22724888796219309,
-      "trend_consistency": 0.038793891414448986,
-      "volatility": -0.14650978339795365,
-      "volume_ratio": -0.5881172593421057
+      "candle_strength": -0.017361899986791524,
+      "momentum_acceleration": 0.10871379272069236,
+      "rel_mom_1d": -0.16904590283072649,
+      "rel_mom_3d": -0.23768053283748863,
+      "rel_mom_7d": 0.017094844459873356,
+      "trend_consistency": 0.07650398097209109,
+      "volatility": -0.32075114013664197,
+      "volume_ratio": -0.26471513362286986
     },
-    "samples": 42,
+    "samples": 43,
     "status": "updated"
   },
   "overview": {
-    "latest_btc_return": 0.044870185135376994,
-    "latest_learning_samples": 42,
-    "latest_selected_average_excess_return": 0.009325496036070958,
-    "latest_selected_average_net_return": 0.05419568117144795,
-    "latest_settlement_at": "2026-12-25T00:08:01.422487+00:00",
-    "settlement_count": 41
+    "latest_btc_return": 0.009660890026271352,
+    "latest_learning_samples": 43,
+    "latest_selected_average_excess_return": -0.005931348941673331,
+    "latest_selected_average_net_return": 0.003729541084598021,
+    "latest_settlement_at": "2026-12-26T00:07:58.860080+00:00",
+    "settlement_count": 42
   },
   "performance": [
     {
@@ -1638,6 +1638,46 @@
       "selected_average_excess_return": 0.009325496036070958,
       "selected_average_net_return": 0.05419568117144795,
       "settled_at": "2026-12-25T00:08:01.422487+00:00"
+    },
+    {
+      "btc_return": 0.009660890026271352,
+      "date": "2026-12-25",
+      "learning_samples": 43,
+      "selected": [
+        {
+          "excess_return": -0.055517858241430296,
+          "gross_return": -0.04385696821515894,
+          "net_return": -0.045856968215158944,
+          "symbol": "STRK/USD"
+        },
+        {
+          "excess_return": -0.01729998777063224,
+          "gross_return": -0.005639097744360888,
+          "net_return": -0.007639097744360888,
+          "symbol": "PUMP/USD"
+        },
+        {
+          "excess_return": -0.003600085687369246,
+          "gross_return": 0.008060804338902106,
+          "net_return": 0.0060608043389021055,
+          "symbol": "ZEC/USD"
+        },
+        {
+          "excess_return": 0.021241577658805078,
+          "gross_return": 0.03290246768507643,
+          "net_return": 0.03090246768507643,
+          "symbol": "LIGHTER/USD"
+        },
+        {
+          "excess_return": 0.02551960933226005,
+          "gross_return": 0.037180499358531405,
+          "net_return": 0.0351804993585314,
+          "symbol": "AERO/USD"
+        }
+      ],
+      "selected_average_excess_return": -0.005931348941673331,
+      "selected_average_net_return": 0.003729541084598021,
+      "settled_at": "2026-12-26T00:07:58.860080+00:00"
     }
   ],
   "plans": [
@@ -2139,19 +2179,19 @@
         "LIGHTER/USD",
         "AERO/USD"
       ],
-      "status": "open"
+      "status": "settled"
     }
   ],
   "schema_version": 1,
   "source_state_version": 2,
   "weights": {
-    "candle_strength": 0.13145981892738665,
-    "momentum_acceleration": 0.09390756632112078,
-    "rel_mom_1d": 0.22368116746633693,
-    "rel_mom_3d": 0.1736974750524784,
-    "rel_mom_7d": 0.1364769426406013,
-    "trend_consistency": 0.10108483976329122,
-    "volatility": -0.2663973519856772,
-    "volume_ratio": 0.014046100504089167
+    "candle_strength": 0.13111258092765082,
+    "momentum_acceleration": 0.09608184217553463,
+    "rel_mom_1d": 0.2203002494097224,
+    "rel_mom_3d": 0.16894386439572862,
+    "rel_mom_7d": 0.13681883952979879,
+    "trend_consistency": 0.10261491938273304,
+    "volatility": -0.27281237478841003,
+    "volume_ratio": 0.008751797831631769
   }
 }
